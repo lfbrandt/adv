@@ -25,17 +25,15 @@ export function OfficeSection() {
           <div className="office-section__content">
             <div className="office-section__copy">
               <p>
-                A Vidolin &amp; Goetzke Advogados Associados atua em
-                diferentes áreas do Direito, aliando conhecimento técnico à
-                atenção dedicada a cada cliente. O escritório busca oferecer
-                soluções jurídicas personalizadas, claras e eficientes, com
-                seriedade, comprometimento e transparência.
+                O escritório Vidolin &amp; Goetzke Advogados Associados atua em
+                várias áreas do Direito, de forma consultiva, preventiva,
+                administrativa, extrajudicial e judicial, aliando sempre rigor
+                técnico à atenção próxima em cada demanda.
               </p>
               <p>
-                Mais do que tratar questões jurídicas isoladamente, a atuação
-                é orientada por estratégia, planejamento e compreensão das
-                necessidades de cada cliente, buscando transformar situações
-                complexas em caminhos jurídicos mais claros e objetivos.
+                Mais do que analisar questões isoladas, estruturamos caminhos
+                jurídicos claros e objetivos, pautados pela ética, pela
+                transparência e pela gestão eficiente dos casos.
               </p>
             </div>
 
@@ -45,9 +43,6 @@ export function OfficeSection() {
             >
               {practiceModes.map((mode) => (
                 <li key={mode.number}>
-                  <span className="office-section__mode-number">
-                    {mode.number}
-                  </span>
                   <span className="office-section__mode-label">
                     {mode.label}
                   </span>

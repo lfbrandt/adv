@@ -2,14 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 
 import { contact, locations } from "@/data/contact";
-
-const footerNavigation = [
-  { href: "/#escritorio", label: "Escritório" },
-  { href: "/#areas", label: "Áreas de atuação" },
-  { href: "/#equipe", label: "Equipe" },
-  { href: "/#unidades", label: "Unidades" },
-  { href: "/#contato", label: "Contato" },
-] as const;
+import { navigation } from "@/data/navigation";
 
 export function Footer() {
   return (
@@ -39,7 +32,7 @@ export function Footer() {
           >
             <p className="site-footer__label">Navegação</p>
             <ul>
-              {footerNavigation.map((item) => (
+              {navigation.map((item) => (
                 <li key={item.href}>
                   <Link href={item.href}>{item.label}</Link>
                 </li>
@@ -52,6 +45,14 @@ export function Footer() {
             <address>
               <a className="site-footer__email" href={contact.emailHref}>
                 {contact.email}
+              </a>
+              <a
+                href={contact.gmailComposeUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Escrever pelo Gmail (abre em nova aba)"
+              >
+                Escrever pelo Gmail
               </a>
               <a
                 href={contact.instagram.url}

@@ -42,110 +42,106 @@ const teamProfileDetails: readonly TeamProfileDetail[] = [
     memberNumber: "01",
     slug: getPublishedRouteSlug(publishedRoutes.teamMembers["01"]),
     biography: [
-      "Luis Guilherme Brandt Goetzke é advogado e Sócio Gestor da Vidolin & Goetzke Advogados Associados. Com mais de 10 anos de atuação, desenvolve trabalho nas áreas de Direito Civil, Direito Empresarial, com ênfase em startups, e Direito Desportivo.",
-      "Sua trajetória profissional é marcada pela integração entre Direito, gestão estratégica e inovação. É responsável pela gestão estratégica do escritório.",
+      "Advogado, sócio fundador e Sócio Gestor da Vidolin & Goetzke Advogados Associados, responsável pela gestão estratégica e administrativa do escritório.",
+      "Com mais de 10 anos de atuação, desenvolve trabalho nas áreas de Direito Civil, com ênfase em inventários e sucessões, Direito Empresarial, Startups e Inovação e Direito Desportivo, integrando prática jurídica, planejamento e inovação.",
     ],
     education: [
       {
         year: "2012",
         description:
-          "Graduação em Direito pela Faculdade de Educação Superior do Paraná — FESP.",
+          "Graduação em Direito — Faculdade de Educação Superior do Paraná (FESP).",
       },
       {
         year: "2014",
         description:
-          "Participação em seminários de inovação pela Universidade de Tecnologia de Compiègne — UTC, França.",
+          "Participação em seminários de inovação na Universidade de Tecnologia de Compiègne (UTC, França).",
       },
       {
         year: "2016",
         description:
-          "MBA em Gestão Estratégica da Inovação pela Pontifícia Universidade Católica do Paraná — PUCPR.",
+          "MBA em Gestão Estratégica da Inovação — Pontifícia Universidade Católica do Paraná (PUCPR).",
       },
       {
         year: "2022",
         description:
-          "Especialização em Gestão Pública pela Universidade Estadual de Ponta Grossa — UEPG.",
+          "Especialização em Gestão Pública — Universidade Estadual de Ponta Grossa (UEPG).",
+      },
+      {
+        year: "2026",
+        description:
+          "Participação em seminários de inovação na LIDE Itália, Milão.",
       },
     ],
     experience: [
-      "Experiência em gestão, planejamento estratégico, estruturação de processos e inovação aplicada ao ambiente jurídico.",
-      "Integração da Comissão de Inovação e Gestão da OAB/PR entre 2016 e 2022 e atuação como coordenador adjunto do Manual de Gestão Jurídica da Seccional, na área de Gestão de Recursos Humanos.",
-      "Atuação como membro dos Conselhos Fiscal e Deliberativo do Paraná Clube entre 2023 e 2026, nos processos internos de fiscalização e de implantação da SAF junto aos conselhos.",
-      "Experiência no setor público relacionada à gestão de Políticas Públicas de Ciência, Tecnologia e Inovação, com publicações de artigos em congressos na área.",
-      "Responsabilidade pela gestão estratégica do escritório, com visão pautada em organização, planejamento e inovação.",
+      "Atuação em organização de processos, planejamento, gestão administrativa e estratégica e inovação aplicada ao ambiente jurídico.",
+      "Foi membro titular da Comissão de Inovação e Gestão da OAB/PR (2016–2022), com atuação como coordenador adjunto do Manual de Gestão Jurídica da Seccional na área de Gestão de Recursos Humanos.",
+      "É membro dos Conselhos Fiscal e Deliberativo do Paraná Clube (2023–2026), acompanhando processos internos de fiscalização e de implantação da Sociedade Anônima do Futebol (SAF) junto aos conselhos.",
+      "Tem experiência no setor público voltada à gestão de políticas públicas de Ciência, Tecnologia e Inovação, com artigos publicados em congressos da área.",
     ],
     seoTitle:
       "Luis Guilherme Brandt Goetzke | Vidolin & Goetzke Advogados Associados",
     seoDescription:
-      "Perfil profissional de Luis Guilherme Brandt Goetzke, advogado e Sócio Gestor, com atuação em Direito Civil, Empresarial, Startups e Direito Desportivo.",
+      "Luis Guilherme Brandt Goetzke, advogado Sócio Gestor, com atuação em Direito Civil, inventários e sucessões, startups, inovação e Direito Desportivo.",
   },
   {
     memberNumber: "02",
     slug: getPublishedRouteSlug(publishedRoutes.teamMembers["02"]),
     biography: [
-      "Ana Carolina de Almeida Goetzke é advogada e Sócia Administradora da Vidolin & Goetzke Advogados Associados, com atuação predominante em Direito do Trabalho e experiência profissional construída ao longo de mais de uma década de prática jurídica.",
-      "Ao longo de sua trajetória, integrou equipes de escritórios de advocacia de diferentes portes e estruturas, adquirindo experiência na condução de demandas judiciais e na gestão do contencioso. Sua atuação profissional é especialmente voltada ao Direito do Trabalho, área em que acumula mais de dez anos de experiência prática.",
-      "Também possui experiência em contencioso cível, negociações, recuperação de créditos e gestão operacional jurídica.",
+      "Advogada, sócia fundadora e Sócia Administradora da Vidolin & Goetzke Advogados Associados, responsável pela área trabalhista e pela gestão administrativa e financeira do escritório.",
+      "Com mais de 10 anos de experiência, atua predominantemente em Direito do Trabalho e Direito Previdenciário, com experiência construída ao longo de mais de uma década de prática jurídica em escritórios de diferentes portes e estruturas, abrangendo condução de demandas judiciais, gestão do contencioso, negociações, recuperação de créditos e organização operacional.",
     ],
     education: [
       {
         year: "2013",
         description:
-          "Graduação em Direito — Faculdade de Educação Superior do Paraná (FESP)",
+          "Graduação em Direito — Faculdade de Educação Superior do Paraná (FESP).",
       },
       {
         year: "2022",
         description:
-          "Pós-graduação em Direito Securitário, com ênfase em Contratos de Seguros e Gestão de Riscos — Verbo Jurídico",
+          "Pós-graduação em Direito Securitário, com ênfase em Contratos de Seguros e Gestão de Riscos — Verbo Jurídico.",
       },
     ],
     experience: [
-      "Direito do Trabalho — Mais de dez anos de experiência prática na área, com atuação nas diferentes etapas do processo trabalhista, incluindo análise inicial, definição da estratégia jurídica, audiências, elaboração de peças, recursos e acompanhamento das fases de execução.",
-      "Contencioso e negociações — Experiência em contencioso cível, negociações e recuperação de créditos.",
-      "Gestão Jurídica — Experiência na organização de equipes, processos internos, relacionamento com clientes e administração de fluxos e rotinas do contencioso.",
-      "Vidolin & Goetzke — Responsável técnica pela área Trabalhista, com atuação também na área Empresarial e participação na gestão e organização do escritório, na estruturação dos fluxos de trabalho, na eficiência operacional e na qualidade dos serviços jurídicos prestados.",
+      "Atuação nas diferentes etapas do processo, incluindo análise inicial, definição de estratégia jurídica, audiências, elaboração de peças, recursos e acompanhamento da execução, com mais de dez anos de experiência prática na área trabalhista.",
+      "Contencioso e negociações: experiência em demandas cíveis, negociações e recuperação de créditos.",
+      "Gestão administrativa, financeira e jurídica: atuação na gestão administrativa e financeira do escritório, organização de equipes, processos internos, relacionamento com clientes, administração de fluxos e rotinas do contencioso e eficiência operacional.",
+      "Participa de estudos na área de Direito do Trabalho e Direito Processual do Trabalho.",
+      "Experiência na área de Direito do Trabalho e Direito Civil, com ênfase em contratos de seguro.",
     ],
     seoTitle:
       "Ana Carolina de Almeida Goetzke | Vidolin & Goetzke Advogados Associados",
     seoDescription:
-      "Advogada Sócia Administradora da Vidolin & Goetzke Advogados Associados, com atuação em Direito do Trabalho, Direito Empresarial e Gestão Jurídica.",
+      "Ana Carolina de Almeida Goetzke, advogada Sócia Administradora, com atuação em Direito do Trabalho, Direito Previdenciário e gestão administrativa e financeira.",
   },
   {
     memberNumber: "03",
     slug: getPublishedRouteSlug(publishedRoutes.teamMembers["03"]),
     phone: "(41) 99109-0020",
     phoneHref: "tel:+5541991090020",
-    areas: [
-      "Direito Civil",
-      "Direito de Família",
-      "Direito do Trabalho",
-      "Direito Previdenciário",
-      "Direito do Consumidor",
-      "Direito Administrativo",
-      "Direito de Trânsito",
-      "Direito Eleitoral",
-    ],
     biography: [
-      "André Henrique de Moura Vidolin é advogado, inscrito na Ordem dos Advogados do Brasil — Seção do Paraná, sob o nº 117.147, formado em Direito pela Faculdade Estácio de Curitiba.",
-      "Possui experiência na advocacia judicial e extrajudicial, com atuação em diferentes áreas do Direito, destacando-se em Direito Civil, Direito de Família, Direito do Trabalho, Direito Previdenciário, Direito do Consumidor, Direito Administrativo, Direito de Trânsito e Direito Eleitoral.",
-      "Sua atuação é pautada pela estratégia jurídica, conhecimento técnico, responsabilidade profissional e proximidade com o cliente, buscando compreender as particularidades de cada caso para construir soluções jurídicas adequadas e efetivas.",
-      "Com uma atuação multidisciplinar, André alia a experiência prática à constante atualização jurídica, buscando oferecer uma advocacia ética, estratégica e comprometida com a defesa dos direitos e interesses de seus clientes.",
+      "Advogado, sócio fundador da Vidolin & Goetzke Advogados Associados, atuando na advocacia judicial e extrajudicial em diferentes frentes.",
+      "Atua no contencioso com destaque no Direito de Família, Direito do Consumidor e Direito Eleitoral, além de atuar nas demais áreas do escritório, unindo técnica jurídica, estratégia e proximidade no atendimento.",
     ],
     education: [
       {
         year: "Graduação",
-        description: "Direito pela Faculdade Estácio de Curitiba.",
+        description:
+          "em Direito — Faculdade Estácio de Curitiba.",
       },
     ],
     experience: [
-      "Em sua trajetória profissional, integrou a Comissão de Direito de Família da OAB — Subseção Colombo, contribuindo para as atividades institucionais da Ordem e para o desenvolvimento e debate de questões relacionadas ao Direito de Família.",
-      "Sua experiência profissional também envolve a atuação perante o Poder Judiciário, órgãos públicos e instituições administrativas, proporcionando uma visão prática e estratégica na condução de demandas judiciais e administrativas.",
-      "Na área de Direito Eleitoral, possui experiência na análise e condução de questões relacionadas ao processo eleitoral, legislação eleitoral e demandas envolvendo candidatos, partidos e agentes públicos.",
+      "Advocacia judicial e extrajudicial: condução de demandas judiciais e administrativas e atuação perante o Poder Judiciário, órgãos públicos e instituições administrativas.",
+      "Direito Civil, Família e Consumidor: atuação em questões cíveis, familiares e consumeristas, buscando soluções adequadas às particularidades de cada caso.",
+      "Direito do Trabalho e Direito Administrativo: acompanhamento de demandas e procedimentos nas respectivas esferas.",
+      "Direito Eleitoral: análise e condução de questões ligadas ao processo eleitoral, legislação eleitoral e demandas envolvendo candidatos, partidos e agentes públicos.",
+      "Foi membro da Comissão de Direito de Família da OAB — Subseção Colombo, contribuindo para atividades institucionais e debates da área.",
+      "Atuou como assessor parlamentar na Câmara Municipal de Campina Grande do Sul, contribuindo diretamente com as mudanças do município.",
     ],
     seoTitle:
       "André Henrique de Moura Vidolin | Vidolin & Goetzke Advogados Associados",
     seoDescription:
-      "Perfil profissional de André Henrique de Moura Vidolin, Advogado Sócio, com atuação em Direito Civil, de Família, Trabalhista, Previdenciário e Eleitoral.",
+      "André Henrique de Moura Vidolin, advogado Sócio de Contencioso e Consultivo, com atuação em Direito Civil, Família, Consumidor, Trabalhista, Administrativo e Eleitoral.",
   },
 ];
 

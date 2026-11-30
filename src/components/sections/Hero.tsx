@@ -6,17 +6,17 @@ export function Hero() {
       <div className="container hero__container">
         <div className="hero__content">
           <p className="hero__eyebrow">
-            Advocacia Estratégica e Humanizada
+            Advocacia estratégica e humanizada
           </p>
 
           <h1 id="hero-title" className="hero__title">
-            Soluções Jurídicas <span>com Visão Estratégica.</span>
+            Soluções jurídicas <span>com visão estratégica.</span>
           </h1>
 
           <p className="hero__description">
-            Conhecimento, estratégia e proximidade para oferecer soluções
-            jurídicas claras, seguras e alinhadas às necessidades de cada
-            cliente.
+            Conhecimento técnico, planejamento e proximidade para conduzir
+            demandas jurídicas com clareza, segurança e alinhamento aos objetivos
+            e necessidades de cada cliente.
           </p>
 
           <nav className="hero__actions" aria-label="Acessos principais">

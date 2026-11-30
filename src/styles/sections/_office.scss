@@ -132,26 +132,9 @@
 }
 
 .office-section__modes li {
-  display: grid;
-  grid-template-columns: 2.75rem minmax(0, 1fr);
-  gap: var(--space-md);
-  align-items: baseline;
   padding-block: var(--space-md);
   border-bottom: 0.0625rem solid
     color-mix(in srgb, var(--color-primary) 20%, transparent);
-}
-
-.office-section__mode-number,
-.practice-area__number {
-  color: color-mix(
-    in srgb,
-    var(--color-primary) 50%,
-    var(--color-accent)
-  );
-  font-family: var(--font-secondary);
-  font-size: 0.75rem;
-  font-weight: 600;
-  letter-spacing: 0.12em;
 }
 
 .office-section__mode-label {

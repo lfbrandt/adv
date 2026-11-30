@@ -1,14 +1,9 @@
 import Image from "next/image";
 import Link from "next/link";
 
+import { MobileNavigation } from "@/components/layout/MobileNavigation";
 import { LinkButton } from "@/components/ui/LinkButton";
-
-const navigation = [
-  { href: "/#escritorio", label: "Escritório" },
-  { href: "/#areas", label: "Áreas de atuação" },
-  { href: "/#equipe", label: "Equipe" },
-  { href: "/#contato", label: "Contato" },
-] as const;
+import { navigation } from "@/data/navigation";
 
 export function Header() {
   return (
@@ -49,6 +44,7 @@ export function Header() {
         >
           Fale conosco
         </LinkButton>
+        <MobileNavigation />
       </div>
     </header>
   );

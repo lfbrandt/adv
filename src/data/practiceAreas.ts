@@ -27,30 +27,30 @@ export const practiceAreas: readonly PracticeArea[] = [
   },
   {
     number: "03",
-    title: "Cível",
+    title: "Civil",
     description:
-      "Assessoria jurídica preventiva, inventários e sucessões, planejamento patrimonial, família, responsabilidade civil, relações de consumo, posse e propriedade.",
+      "Assessoria preventiva, família, inventários e sucessões, planejamento patrimonial, questões bancárias e de consumo, responsabilidade civil, posse e propriedade.",
     href: publishedRoutes.practiceAreas["03"],
   },
   {
     number: "04",
-    title: "Empresarial — Startups e Negócios Inovadores",
+    title: "Empresarial, Startups e Inovação",
     description:
-      "Estruturação e governança de startups, consultoria empresarial, contratos, projetos de inovação, captação de recursos de fomento e relações empresariais com o Poder Público.",
+      "Estruturação societária, governança, contratos, fomento à inovação, relações com o Poder Público e suporte à adequação regulatória e certificação de produtos.",
     href: publishedRoutes.practiceAreas["04"],
   },
   {
     number: "05",
     title: "Desportivo",
     description:
-      "Assessoria trabalhista desportiva, contratos, governança, clubes-empresa e suporte jurídico relacionado a modelos societários no esporte.",
+      "Assessoria a clubes, SAFs e agentes do esporte em estruturação institucional, contratos, direitos de imagem, governança e conflitos trabalhistas, cíveis e disciplinares.",
     href: publishedRoutes.practiceAreas["05"],
   },
   {
     number: "06",
     title: "Eleitoral e Partidário",
     description:
-      "Consultoria e assessoria em processo eleitoral, candidaturas, prestação de contas, propaganda, ações eleitorais, elegibilidade e planejamento jurídico-eleitoral.",
+      "Consultoria preventiva, organização partidária, registro de candidaturas, prestação de contas e atuação no contencioso eleitoral.",
     href: publishedRoutes.practiceAreas["06"],
   },
 ];

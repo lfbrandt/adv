@@ -25,6 +25,24 @@ pnpm-debug.log*
 /coverage
 *.tsbuildinfo
 next-env.d.ts
+screenshots/
+test-results/
+playwright-report/
+/artifacts/
+/tmp/
+/temp/
+/backups/
+/chrome-session/
+*.tmp
+*.bak
+
+# Local credential files
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*.json
+service-account*.json
 
 # Operating systems and editors
 .DS_Store
@@ -41,8 +59,8 @@ Thumbs.db
 # Keep locally, but do not commit to the repository.
 # --------------------------------------------------
 
-/AGENTS.md
-/CLAUDE.md
+AGENTS.md
+CLAUDE.md
 
 # --------------------------------------------------
 # Client source materials

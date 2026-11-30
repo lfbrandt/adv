@@ -1,12 +1,14 @@
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
+import { site } from "@/data/site";
 
 import "@/styles/main.scss";
 
 export const metadata: Metadata = {
-  title: "Vidolin & Goetzke Advogados Associados",
-  description:
-    "Soluções jurídicas com visão estratégica, atuação especializada e atendimento próximo.",
+  title: site.name,
+  description: site.description,
+  metadataBase: site.url ?? null,
+  robots: { index: Boolean(site.url), follow: Boolean(site.url) },
   icons: {
     icon: "/brand/logo-fundo-azul.jpg",
   },
@@ -19,7 +21,7 @@ type RootLayoutProps = Readonly<{
 
 export default function RootLayout({ children }: RootLayoutProps) {
   return (
-    <html lang="pt-BR" data-scroll-behavior="smooth">
+    <html lang={site.language} data-scroll-behavior="smooth">
       <body>{children}</body>
     </html>
   );

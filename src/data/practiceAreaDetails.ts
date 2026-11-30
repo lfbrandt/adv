@@ -5,15 +5,13 @@ import {
 
 export type PracticeAreaService = Readonly<{
   title: string;
-  description?: string;
+  description: string;
 }>;
 
 export type PracticeAreaDetail = Readonly<{
   slug: string;
   title: string;
   eyebrow: string;
-  heroDescription: string;
-  introductionTitle: string;
   introduction: string;
   services: readonly PracticeAreaService[];
   audience: readonly string[];
@@ -26,202 +24,278 @@ export const practiceAreaDetails = [
     slug: getPublishedRouteSlug(publishedRoutes.practiceAreas["01"]),
     title: "Direito Trabalhista",
     eyebrow: "Área de atuação",
-    heroDescription:
-      "Atuação consultiva, preventiva e contenciosa nas relações de trabalho.",
-    introductionTitle: "Atuação trabalhista",
     introduction:
-      "A atuação trabalhista do escritório abrange consultoria, prevenção e contencioso, atendendo trabalhadores e empresas em questões relacionadas às relações de trabalho, estruturação jurídica e solução de conflitos.",
+      "Atuação consultiva, preventiva e contenciosa nas relações de trabalho, voltada a empresas e trabalhadores na organização jurídica, na mitigação de riscos e na condução técnica de conflitos administrativos e judiciais.",
     services: [
       {
-        title: "Reclamatórias Trabalhistas",
-        description: "Representação de funcionários em demandas judiciais.",
+        title: "Consultoria e Prevenção Trabalhista",
+        description:
+          "Orientação contínua, análise de rotinas e práticas voltadas à segurança jurídica e à redução de passivos trabalhistas.",
+      },
+      {
+        title: "Litígios de Acidentes de Trabalho e Doenças Ocupacionais",
+        description:
+          "Atuação em demandas judiciais e administrativas ligadas a acidentes de trabalho, doenças ocupacionais e seus desdobramentos.",
+      },
+      {
+        title: "Estruturação Trabalhista para Empresas, Startups e Negócios Inovadores",
+        description:
+          "Suporte jurídico para empresas de pequeno, médio e grande porte e startups na organização de equipes, modelos de contratação e adequação trabalhista de novos negócios.",
       },
       {
         title: "Contencioso Trabalhista",
-        description: "Representação em demandas judiciais.",
+        description:
+          "Representação em demandas judiciais e administrativas, incluindo defesa empresarial, reclamatórias trabalhistas e litígios sobre acidentes de trabalho e doenças ocupacionais.",
       },
       {
-        title: "Consultoria, assessoria e preventivo trabalhista",
-      },
-      {
-        title: "Litígios de acidentes de trabalho e doenças ocupacionais",
-      },
-      {
-        title: "Estruturação trabalhista de startups e negócios inovadores",
+        title: "Reclamatórias Trabalhistas",
+        description:
+          "Representação em ações trabalhistas envolvendo cobrança de verbas, direitos e discussão de irregularidades nas relações de trabalho.",
       },
     ],
     audience: [
-      "A atuação atende trabalhadores urbanos, rurais e domésticos, autônomos dependentes, profissionais sem registro e empregados que sofreram violações de direitos, incluindo verbas não pagas, assédio, irregularidades contratuais, jornadas abusivas, acidentes ou doenças ocupacionais.",
-      "Também abrange empresas de pequeno, médio e grande porte, especialmente startups e negócios inovadores que necessitam de consultoria preventiva, estruturação trabalhista, defesa em litígios e redução de passivo.",
+      "A atuação abrange trabalhadores urbanos, rurais, domésticos, autônomos dependentes, profissionais sem registro e empregados em situações como verbas não pagas, irregularidades contratuais, jornadas abusivas, assédio, acidentes de trabalho, doenças ocupacionais, entre outros.",
+      "Também atendemos empresas de pequeno, médio e grande porte — com especial atenção a startups e negócios inovadores — na consultoria preventiva, na estruturação trabalhista, na redução de passivo e na defesa em litígios.",
     ],
     seoTitle:
       "Direito Trabalhista | Vidolin & Goetzke Advogados Associados",
     seoDescription:
-      "Atuação em Direito Trabalhista para trabalhadores e empresas, com consultoria, prevenção, estruturação jurídica e representação em demandas judiciais.",
+      "Direito Trabalhista para empresas e trabalhadores: prevenção, estruturação trabalhista, acidentes de trabalho e representação administrativa e judicial.",
   },
   {
     slug: getPublishedRouteSlug(publishedRoutes.practiceAreas["02"]),
     title: "Direito Previdenciário",
     eyebrow: "Área de atuação",
-    heroDescription:
-      "Orientação, planejamento e representação administrativa e judicial em questões previdenciárias.",
-    introductionTitle: "Atuação previdenciária",
     introduction:
-      "A atuação previdenciária do escritório abrange orientação, planejamento e representação administrativa e judicial em questões relacionadas a benefícios, incapacidade e organização previdenciária.",
+      "A atuação do escritório nesta área abrange orientação técnica, planejamento contributivo e representação administrativa e judicial em matéria previdenciária e assistencial, voltados à organização previdenciária e à defesa dos direitos de segurados e beneficiários.",
     services: [
       {
         title: "Atuação Administrativa e Judicial Previdenciária",
         description:
-          "Atuação em litígios previdenciários nas esferas administrativa e judicial.",
+          "Condução de requerimentos, defesas, recursos administrativos e ações judiciais previdenciárias.",
       },
-      { title: "Planejamento Previdenciário Estratégico" },
-      { title: "Concessão e Revisão de Benefícios Previdenciários" },
-      { title: "Benefícios Assistenciais — LOAS/BPC" },
-      { title: "Acidentes do Trabalho e Benefícios por Incapacidade" },
+      {
+        title: "Planejamento Previdenciário Estratégico",
+        description:
+          "Análise do histórico contributivo, projeção de cenários e orientação para aposentadoria e organização previdenciária.",
+      },
+      {
+        title: "Concessão e Revisão de Benefícios Previdenciários",
+        description:
+          "Orientação e atuação administrativa e judicial para concessão, revisão ou restabelecimento de benefícios.",
+      },
+      {
+        title: "Benefícios Assistenciais (LOAS/BPC)",
+        description:
+          "Atuação administrativa e judicial voltada a benefícios assistenciais para idosos e pessoas com deficiência em situação de vulnerabilidade social.",
+      },
+      {
+        title: "Acidentes do Trabalho e Benefícios por Incapacidade",
+        description:
+          "Condução de demandas relacionadas à incapacidade laboral temporária ou permanente e a acidentes de trabalho.",
+      },
     ],
     audience: [
-      "A atuação atende segurados do INSS em geral, incluindo empregados, contribuintes individuais, MEIs, facultativos e empresários que buscam obter, revisar ou restabelecer benefícios previdenciários e assistenciais, bem como segurados incapacitados por doença ou acidente.",
+      "A atuação atende segurados do INSS em geral — incluindo empregados, contribuintes individuais, MEIs, facultativos e empresários — que buscam obter, revisar ou restabelecer benefícios previdenciários e assistenciais, bem como segurados incapacitados por doença ou acidente.",
       "Também abrange idosos e pessoas com deficiência em situação de vulnerabilidade social, além de clientes interessados em planejamento previdenciário estratégico para aposentadoria.",
     ],
     seoTitle:
       "Direito Previdenciário | Vidolin & Goetzke Advogados Associados",
     seoDescription:
-      "Atuação em Direito Previdenciário com planejamento, benefícios, incapacidade e representação administrativa e judicial.",
+      "Direito Previdenciário com planejamento contributivo, concessão e revisão de benefícios, LOAS/BPC e demandas por incapacidade e acidentes do trabalho.",
   },
   {
     slug: getPublishedRouteSlug(publishedRoutes.practiceAreas["03"]),
-    title: "Direito Cível",
+    title: "Direito Civil",
     eyebrow: "Área de atuação",
-    heroDescription:
-      "Assessoria preventiva e suporte jurídico em questões patrimoniais, familiares, sucessórias e consumeristas.",
-    introductionTitle: "Atuação cível",
     introduction:
-      "A atuação cível reúne assessoria preventiva e suporte jurídico em questões patrimoniais, familiares, sucessórias, consumeristas e relacionadas à responsabilidade civil, posse e propriedade.",
+      "A atuação do escritório nesta área reúne assessoria jurídica preventiva e suporte judicial e extrajudicial em questões patrimoniais, Direito de Família (divórcio, pensão alimentícia, guarda de menores, tutela e curatela), Direito Sucessório (inventário judicial e extrajudicial, testamentos e heranças), questões bancárias e consumeristas, responsabilidade civil e Direito Real (ações possessórias e usucapião).",
     services: [
-      { title: "Assessoria Jurídica Preventiva" },
-      { title: "Inventários e Sucessões" },
-      { title: "Planejamento Patrimonial e Sucessório" },
-      { title: "Holding Familiar" },
-      { title: "Direito de Família" },
-      { title: "Responsabilidade Civil" },
-      { title: "Direito do Consumidor" },
+      {
+        title: "Assessoria Jurídica Preventiva",
+        description:
+          "Orientação estratégica, análise de riscos e prevenção de conflitos no âmbito cível.",
+      },
+      {
+        title: "Inventários e Sucessões",
+        description:
+          "Condução de inventários judiciais e extrajudiciais, partilhas, testamentos e regularização sucessória.",
+      },
+      {
+        title: "Planejamento Patrimonial e Sucessório",
+        description:
+          "Estruturação jurídica voltada à organização, preservação e sucessão patrimonial.",
+      },
+      {
+        title: "Holding Familiar",
+        description:
+          "Constituição e organização de estruturas societárias para gestão e proteção patrimonial e sucessória.",
+      },
+      {
+        title: "Direito de Família",
+        description:
+          "Atuação em demandas familiares — como divórcio, pensão alimentícia, guarda de menores, tutela e curatela — e medidas de proteção de direitos.",
+      },
+      {
+        title: "Responsabilidade Civil",
+        description:
+          "Demandas envolvendo indenizações, reparação de danos e cumprimento de obrigações.",
+      },
+      {
+        title: "Direito do Consumidor",
+        description:
+          "Defesa e orientação em questões e conflitos decorrentes de relações de consumo.",
+      },
       {
         title: "Propriedade e Posse",
-        description: "Usucapião e ações possessórias.",
+        description:
+          "Atuação em ações possessórias, usucapião e demandas relativas a bens e direitos reais.",
       },
     ],
     audience: [
-      "A atuação atende pessoas físicas, famílias e empresas que necessitam de assessoria preventiva, solução de conflitos, regularização patrimonial, planejamento sucessório, estruturação de holdings familiares, atuação em inventários e demandas de família, responsabilidade civil, consumo, posse e propriedade.",
-      "Também abrange consumidores e cidadãos em geral que buscam proteção e reparação de direitos.",
+      "A atuação atende pessoas físicas, famílias e empresas que necessitam de assessoria preventiva, solução de conflitos, regularização patrimonial, planejamento sucessório, estruturação de holdings familiares, atuação em inventários e demandas de família, responsabilidade civil, questões bancárias, consumo, posse e propriedade.",
+      "Também abrange consumidores e cidadãos em geral que buscam proteção e reparação de direitos nas relações de consumo.",
     ],
-    seoTitle: "Direito Cível | Vidolin & Goetzke Advogados Associados",
+    seoTitle:
+      "Direito Civil | Vidolin & Goetzke Advogados Associados",
     seoDescription:
-      "Atuação em Direito Cível com assessoria preventiva, família, sucessões, planejamento patrimonial, responsabilidade civil, consumo, posse e propriedade.",
+      "Direito Civil: família, inventários, sucessões, planejamento patrimonial, questões bancárias e de consumo, responsabilidade civil, posse e propriedade.",
   },
   {
     slug: getPublishedRouteSlug(publishedRoutes.practiceAreas["04"]),
-    title: "Direito Empresarial e Startups",
+    title: "Direito Empresarial, Startups e Inovação",
     eyebrow: "Área de atuação",
-    heroDescription:
-      "Suporte jurídico para estruturação, governança, contratos e inovação em startups e negócios inovadores.",
-    introductionTitle: "Atuação empresarial",
     introduction:
-      "A atuação empresarial é voltada especialmente a startups e negócios inovadores, reunindo suporte jurídico para estruturação, governança, contratos, inovação, captação de recursos e relações empresariais.",
+      "A atuação do escritório nesta área é voltada especialmente a startups, negócios inovadores e empresas, reunindo suporte jurídico preventivo e estratégico para estruturação societária, governança, contratos, projetos de inovação, captação de recursos de fomento, adequação regulatória e certificação de produtos, além de relações contratuais empresariais.",
     services: [
-      { title: "Constituição, Reestruturação e Governança de Startups" },
       {
-        title: "Consultoria Jurídica Empresarial Contínua",
-        description: "Com base no modelo de negócio da startup.",
+        title: "Constituição, Reestruturação e Governança de Startups",
+        description:
+          "Organização societária, reestruturação de negócios e estruturação de práticas de governança.",
       },
       {
-        title: "Consultoria Jurídica e Estratégica",
+        title: "Consultoria Jurídica Empresarial Contínua",
         description:
-          "Captação de recursos de fomento à inovação, com suporte e proteção ao investidor.",
+          "Orientação recorrente alinhada ao modelo de negócio da startup ou da empresa.",
+      },
+      {
+        title: "Consultoria Jurídica e Estratégica (Fomento e Investimentos)",
+        description:
+          "Suporte jurídico em captação de recursos de fomento à inovação e estruturação de relações com investidores.",
       },
       {
         title: "Revisão Legal de Projetos de Inovação",
-        description: "Para captação de recursos de fomento público.",
+        description:
+          "Análise e adequação jurídica de projetos voltados à captação de recursos de fomento público.",
       },
       {
         title: "Contratos Empresariais",
         description:
-          "Memorandos de Entendimento, contratos de parceria e Vesting.",
+          "Elaboração e revisão de memorandos de entendimento (MoU), contratos de parceria, vesting e demais instrumentos estratégicos.",
       },
-      { title: "Relações Empresariais com o Poder Público" },
+      {
+        title: "Relações Empresariais com o Poder Público",
+        description:
+          "Orientação e suporte jurídico nas interações e demandas empresariais perante o Poder Público.",
+      },
+      {
+        title: "Adequação Regulatória e Certificação de Produtos",
+        description:
+          "Suporte jurídico em exigências regulatórias, análise de conformidade legal e revisão de contratos ligados à certificação e validação de produtos.",
+      },
     ],
     audience: [
-      "A atuação atende startups em estágios de ideação, tração e scale-up, founders, empresas inovadoras, investidores, aceleradoras, PMEs e organizações que demandam apoio jurídico em governança, estrutura societária, contratos empresariais e relações com o poder público.",
-      "Também abrange demandas relacionadas à captação de recursos e à adequação regulatória para editais de fomento à inovação.",
+      "A atuação atende startups em estágios de ideação, tração e scale-up, founders, empresas inovadoras, investidores, aceleradoras, pequenas e médias empresas (PMEs) e organizações que demandam apoio jurídico em governança, estrutura societária, contratos empresariais e relações com o Poder Público.",
+      "Também abrange demandas relacionadas à captação de recursos, adequação regulatória para editais de fomento à inovação e suporte jurídico em processos de certificação de produtos.",
     ],
     seoTitle:
-      "Direito Empresarial e Startups | Vidolin & Goetzke Advogados Associados",
+      "Direito Empresarial, Startups e Inovação | Vidolin & Goetzke Advogados Associados",
     seoDescription:
-      "Atuação jurídica para startups e negócios inovadores em estruturação, governança, contratos, inovação, captação de recursos e relações empresariais.",
+      "Direito Empresarial, Startups e Inovação: governança, contratos, fomento, relações com o Poder Público, adequação regulatória e certificação de produtos.",
   },
   {
     slug: getPublishedRouteSlug(publishedRoutes.practiceAreas["05"]),
     title: "Direito Desportivo",
     eyebrow: "Área de atuação",
-    heroDescription:
-      "Suporte jurídico às relações profissionais, contratuais, societárias e de governança no esporte.",
-    introductionTitle: "Atuação desportiva",
     introduction:
-      "A atuação em Direito Desportivo envolve suporte jurídico às relações profissionais, contratuais, societárias e de governança no ambiente esportivo.",
+      "A atuação do escritório nesta área abrange assessoria jurídica preventiva, estruturação institucional e representação administrativa e contenciosa para entidades desportivas, clubes, atletas, treinadores e agentes do mercado esportivo, envolvendo questões societárias, contratuais, trabalhistas e disciplinares.",
     services: [
-      { title: "Assessoria Trabalhista Desportiva" },
-      { title: "Contratos e Governança Desportiva" },
-      { title: "Clubes-Empresa e Modelos Societários" },
+      {
+        title: "Estruturação Societária e Estatutária (Clubes e SAF)",
+        description:
+          "Assessoria na elaboração e revisão de estatutos sociais, regimentos internos, governança corporativa e processos de constituição ou transição para Sociedade Anônima do Futebol (SAF).",
+      },
+      {
+        title: "Contratos Desportivos e de Imagem",
+        description:
+          "Elaboração, revisão e negociação de contratos especiais de trabalho desportivo, contratos de formação, cessão de direitos de imagem, agenciamento e patrocínio.",
+      },
+      {
+        title: "Justiça Desportiva e Contencioso Disciplinar",
+        description:
+          "Defesa e representação de atletas, comissões técnicas e entidades perante comissões disciplinares, Tribunais de Justiça Desportiva (TJD) e Superior Tribunal de Justiça Desportiva (STJD).",
+      },
+      {
+        title: "Consultoria Preventiva e Governança Esportiva",
+        description:
+          "Orientação jurídica contínua sobre normas desportivas nacionais e internacionais, regulamentos de competições e conformidade institucional.",
+      },
+      {
+        title: "Contencioso Trabalhista e Cível Desportivo",
+        description:
+          "Atuação em litígios envolvendo verbas desportivas, cláusulas indenizatórias, transferências, direitos econômicos e responsabilidade civil no esporte.",
+      },
     ],
     audience: [
-      "A atuação atende atletas profissionais, clubes, entidades desportivas, empresários do esporte, clubes-empresa (SAF), gestores esportivos e organizações que necessitam de assessoria trabalhista desportiva, negociação e elaboração de contratos, governança esportiva, estrutura societária e suporte jurídico nas relações profissionais do esporte.",
+      "A atuação atende clubes, associações desportivas, Sociedades Anônimas do Futebol (SAFs), federações, ligas e projetos esportivos que necessitam de suporte em governança, revisão estatutária, estruturação societária e defesa perante a Justiça Desportiva.",
+      "Também abrange atletas profissionais e amadores, treinadores, intermediários, patrocinadores e investidores que buscam segurança jurídica na elaboração de contratos, gestão de direitos de imagem e solução de conflitos desportivos.",
     ],
     seoTitle:
       "Direito Desportivo | Vidolin & Goetzke Advogados Associados",
     seoDescription:
-      "Atuação em Direito Desportivo com assessoria trabalhista, contratos, governança, clubes-empresa e modelos societários no esporte.",
+      "Direito Desportivo: clubes e SAFs, contratos e imagem, governança, Justiça Desportiva e litígios trabalhistas e cíveis no esporte.",
   },
   {
     slug: getPublishedRouteSlug(publishedRoutes.practiceAreas["06"]),
     title: "Direito Eleitoral e Partidário",
     eyebrow: "Área de atuação",
-    heroDescription:
-      "Consultoria preventiva, assessoria eleitoral e representação perante a Justiça Eleitoral.",
-    introductionTitle: "Atuação eleitoral e partidária",
     introduction:
-      "A atuação em Direito Eleitoral e Partidário reúne consultoria preventiva, assessoria durante o processo eleitoral e representação jurídica perante a Justiça Eleitoral.",
+      "A atuação do escritório nesta área abrange consultoria jurídica preventiva, acompanhamento de campanhas e representação administrativa e judicial para partidos políticos, pré-candidatos, candidatos, coligações e agentes políticos, assegurando conformidade legal antes, durante e após o processo eleitoral.",
     services: [
-      { title: "Consultoria e Assessoria Jurídica em Direito Eleitoral" },
       {
-        title: "Registro de Candidaturas e Acompanhamento do Processo Eleitoral",
-      },
-      {
-        title: "Prestação de Contas Eleitorais",
-        description: "Para candidatos, partidos políticos e federações.",
-      },
-      { title: "Assessoria Jurídica em Campanhas Eleitorais" },
-      { title: "Propaganda Eleitoral e Partidária" },
-      { title: "Ações e Representações Eleitorais" },
-      {
-        title: "Defesa em Processos e Recursos Eleitorais",
+        title: "Consultoria Eleitoral Preventiva e Compliance de Campanha",
         description:
-          "Investigação judicial eleitoral, ações de impugnação de mandato eletivo e recursos eleitorais.",
+          "Orientação jurídica contínua durante a pré-campanha e a campanha eleitoral, abrangendo regras de propaganda eleitoral, condutas vedadas, arrecadação e gastos.",
       },
-      { title: "Inelegibilidades, Desincompatibilização e Elegibilidade" },
       {
-        title: "Assessoria Jurídica a Partidos, Federações e Agentes Políticos",
+        title: "Direito Partidário e Organização Institucional",
         description:
-          "Para candidatos, agentes públicos e detentores de mandato eletivo.",
+          "Assessoria na estruturação de diretórios e comissões provisórias, elaboração e reforma de estatutos partidários, convenções, federações, coligações e resolução de conflitos internos.",
       },
-      { title: "Compliance Eleitoral e Planejamento Jurídico-Eleitoral" },
+      {
+        title: "Registro de Candidaturas e Elegibilidade",
+        description:
+          "Análise técnica das condições de elegibilidade e causas de inelegibilidade, instrução de pedidos de registro e atuação em impugnações.",
+      },
+      {
+        title: "Prestação de Contas Eleitorais e Partidárias",
+        description:
+          "Acompanhamento jurídico da prestação de contas de campanha e das contas anuais dos partidos políticos perante a Justiça Eleitoral, incluindo defesas e recursos.",
+      },
+      {
+        title: "Contencioso Eleitoral",
+        description:
+          "Representação e defesa em ações eleitorais, representações por propaganda irregular, direito de resposta, ações de investigação judicial eleitoral (AIJE), ações de impugnação de mandato eletivo (AIME) e recursos perante os Tribunais Regionais Eleitorais (TRE) e o Tribunal Superior Eleitoral (TSE).",
+      },
     ],
     audience: [
-      "A atuação atende candidatos, pré-candidatos, partidos políticos, federações partidárias, detentores de mandato eletivo, agentes públicos, assessores parlamentares, coordenadores de campanha e profissionais da comunicação política.",
-      "Também abrange pessoas físicas ou jurídicas que necessitam de consultoria preventiva, assessoria durante o processo eleitoral, atuação perante a Justiça Eleitoral, prestação de contas, defesa em ações eleitorais e orientação sobre legislação eleitoral e partidária.",
+      "A atuação atende partidos políticos, diretórios municipais e estaduais, federações, coligações e lideranças partidárias que demandam organização institucional, segurança jurídica em convenções e acompanhamento de contas anuais.",
+      "Também abrange pré-candidatos, candidatos, detentores de mandato eletivo, coordenadores de campanha e equipes de comunicação que buscam orientação preventiva, registro de candidaturas, regularidade na prestação de contas e defesa técnica no contencioso eleitoral.",
     ],
     seoTitle:
       "Direito Eleitoral e Partidário | Vidolin & Goetzke Advogados Associados",
     seoDescription:
-      "Atuação em Direito Eleitoral e Partidário com consultoria preventiva, candidaturas, prestação de contas, campanhas e representação perante a Justiça Eleitoral.",
+      "Direito Eleitoral e Partidário: compliance de campanha, organização partidária, candidaturas, contas eleitorais e partidárias e contencioso eleitoral.",
   },
 ] as const satisfies readonly PracticeAreaDetail[];
 

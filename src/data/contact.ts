@@ -6,9 +6,13 @@ export type Location = Readonly<{
   postalCode: string;
 }>;
 
+const email = "vidolin.goetzke@gmail.com";
+const emailSubject = "Contato pelo site institucional";
+
 export const contact = {
-  email: "vidolin.goetzke@gmail.com",
-  emailHref: "mailto:vidolin.goetzke@gmail.com",
+  email,
+  emailHref: `mailto:${email}`,
+  gmailComposeUrl: `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(email)}&su=${encodeURIComponent(emailSubject)}`,
   instagram: {
     handle: "@vidolinegoetzke",
     url: "https://www.instagram.com/vidolinegoetzke/",

@@ -6,10 +6,16 @@ import { LocationsSection } from "@/components/sections/LocationsSection";
 import { OfficeSection } from "@/components/sections/OfficeSection";
 import { PracticeAreas } from "@/components/sections/PracticeAreas";
 import { TeamSection } from "@/components/sections/TeamSection";
+import { InstitutionalStructuredData } from "@/components/internal/InstitutionalStructuredData";
+import { site } from "@/data/site";
+import { pageMetadata } from "@/lib/seo";
+
+export const metadata = pageMetadata(site.name, site.description, "/");
 
 export default function Home() {
   return (
     <>
+      <InstitutionalStructuredData />
       <a className="skip-link" href="#conteudo-principal">
         Pular para o conteúdo
       </a>

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
+import { pageMetadata } from "@/lib/seo";
 
 import { Breadcrumbs } from "@/components/internal/Breadcrumbs";
 import { InternalCta } from "@/components/internal/InternalCta";
@@ -30,10 +31,7 @@ export async function generateMetadata({
     notFound();
   }
 
-  return {
-    title: area.seoTitle,
-    description: area.seoDescription,
-  };
+  return pageMetadata(area.seoTitle, area.seoDescription, `/areas/${area.slug}`);
 }
 
 export default async function PracticeAreaPage({
@@ -49,6 +47,7 @@ export default async function PracticeAreaPage({
   return (
     <InternalPageShell>
       <Breadcrumbs
+        currentPath={`/areas/${area.slug}`}
         items={[
           { label: "Início", href: "/" },
           { label: "Áreas de atuação", href: "/#areas" },
@@ -58,17 +57,15 @@ export default async function PracticeAreaPage({
       <InternalHero
         eyebrow={area.eyebrow}
         title={area.title}
-        description={area.heroDescription}
       />
 
       <section
         className="internal-section area-introduction"
         aria-labelledby="area-introduction-title"
       >
-        <div className="container internal-section__grid">
-          <div className="internal-section__heading">
-            <p className="internal-section__eyebrow">Visão geral</p>
-            <h2 id="area-introduction-title">{area.introductionTitle}</h2>
+        <div className="container">
+          <div className="internal-section__heading internal-section__heading--wide">
+            <h2 id="area-introduction-title">Visão geral</h2>
           </div>
           <p className="internal-section__lead">{area.introduction}</p>
         </div>
@@ -80,8 +77,7 @@ export default async function PracticeAreaPage({
       >
         <div className="container">
           <div className="internal-section__heading internal-section__heading--wide">
-            <p className="internal-section__eyebrow">Escopo</p>
-            <h2 id="area-services-title">Serviços e atuações</h2>
+            <h2 id="area-services-title">Escopo de atuação da área</h2>
           </div>
           <ol
             className="area-services__list"
@@ -90,7 +86,7 @@ export default async function PracticeAreaPage({
             {area.services.map((service) => (
               <li key={service.title}>
                 <h3>{service.title}</h3>
-                {service.description ? <p>{service.description}</p> : null}
+                <p>{service.description}</p>
               </li>
             ))}
           </ol>
@@ -101,10 +97,10 @@ export default async function PracticeAreaPage({
         className="internal-section area-audience"
         aria-labelledby="area-audience-title"
       >
-        <div className="container internal-section__grid">
-          <div className="internal-section__heading">
-            <p className="internal-section__eyebrow">Para quem atuamos</p>
-            <h2 id="area-audience-title">Público e perfil de demanda</h2>
+        <div className="container">
+          <div className="internal-section__heading internal-section__heading--wide">
+            <p className="internal-section__eyebrow">Público-alvo</p>
+            <h2 id="area-audience-title">Para quem atuamos?</h2>
           </div>
           <div className="area-audience__copy">
             {area.audience.map((paragraph) => (

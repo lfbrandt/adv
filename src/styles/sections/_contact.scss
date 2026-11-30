@@ -89,6 +89,13 @@
   margin-top: var(--space-xl);
 }
 
+.contact-section__units-link {
+  display: flex;
+  width: fit-content;
+  margin-top: var(--space-md);
+  color: var(--color-accent-on-light);
+}
+
 .contact-section__detail a:active {
   color: var(--color-accent-on-light);
 }

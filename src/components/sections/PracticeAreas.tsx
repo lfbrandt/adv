@@ -17,20 +17,11 @@ export function PracticeAreas() {
               Áreas de atuação
             </h2>
           </div>
-
-          <p className="practice-areas__introduction">
-            O escritório atua de forma consultiva, administrativa e judicial
-            em diferentes áreas do Direito, combinando conhecimento técnico,
-            estratégia e acompanhamento próximo de cada demanda.
-          </p>
         </header>
 
         <div className="practice-areas__grid">
           {practiceAreas.map((area) => (
             <article className="practice-area" key={area.number}>
-              <span className="practice-area__number" aria-hidden="true">
-                {area.number}
-              </span>
               <h3 className="practice-area__title">{area.title}</h3>
               <p className="practice-area__description">
                 {area.description}
@@ -38,8 +29,9 @@ export function PracticeAreas() {
                   <Link
                     className="editorial-link practice-area__link"
                     href={area.href}
+                    aria-label={`Conheça a área de Direito ${area.title}`}
                   >
-                    Conheça esta atuação
+                    Conheça a área
                     <span className="editorial-link__arrow" aria-hidden="true">
                       →
                     </span>

@@ -9,28 +9,11 @@
   padding-block: clamp(5rem, 9vw, 8rem);
 }
 
-.practice-areas__header {
-  display: grid;
-  gap: var(--space-xl);
-}
-
 .practice-areas__title {
   margin-top: var(--space-lg);
   font-size: clamp(2.625rem, 9vw, 4.5rem);
   letter-spacing: -0.035em;
   line-height: 1.02;
-}
-
-.practice-areas__introduction {
-  max-width: 39rem;
-  color: color-mix(
-    in srgb,
-    var(--color-primary) 86%,
-    var(--color-neutral)
-  );
-  font-family: var(--font-secondary);
-  font-size: clamp(1rem, 2vw, 1.125rem);
-  line-height: 1.75;
 }
 
 .practice-areas__grid {
@@ -48,7 +31,6 @@
 }
 
 .practice-area__title {
-  margin-top: var(--space-sm);
   font-size: clamp(1.25rem, 5vw, 1.5rem);
   letter-spacing: 0.035em;
   line-height: 1.25;
@@ -68,16 +50,6 @@
 }
 
 @include breakpoints.from(tablet) {
-  .practice-areas__header {
-    grid-template-columns: minmax(0, 0.9fr) minmax(20rem, 1.1fr);
-    gap: clamp(var(--space-xl), 7vw, var(--space-3xl));
-    align-items: start;
-  }
-
-  .practice-areas__introduction {
-    margin-top: calc(var(--space-lg) + 1.05rem);
-  }
-
   .practice-areas__grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
@@ -94,7 +66,7 @@
 
   .practice-area {
     display: grid;
-    grid-row: span 3;
+    grid-row: span 2;
     grid-template-rows: subgrid;
     padding-block: clamp(
       var(--space-xl),
@@ -105,10 +77,6 @@
 }
 
 @include breakpoints.from(desktop) {
-  .practice-areas__header {
-    grid-template-columns: minmax(0, 1fr) minmax(24rem, 1fr);
-  }
-
   .practice-areas__grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }

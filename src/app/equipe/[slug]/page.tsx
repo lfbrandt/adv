@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
+import { pageMetadata } from "@/lib/seo";
 
 import { Breadcrumbs } from "@/components/internal/Breadcrumbs";
 import { InternalCta } from "@/components/internal/InternalCta";
@@ -27,10 +28,7 @@ export async function generateMetadata({
     notFound();
   }
 
-  return {
-    title: profile.seoTitle,
-    description: profile.seoDescription,
-  };
+  return pageMetadata(profile.seoTitle, profile.seoDescription, `/equipe/${profile.slug}`);
 }
 
 export default async function TeamProfilePage({
@@ -46,6 +44,7 @@ export default async function TeamProfilePage({
   return (
     <InternalPageShell>
       <Breadcrumbs
+        currentPath={`/equipe/${profile.slug}`}
         items={[
           { label: "Início", href: "/" },
           { label: "Equipe", href: "/#equipe" },
@@ -94,8 +93,7 @@ export default async function TeamProfilePage({
       >
         <div className="container">
           <div className="internal-section__heading internal-section__heading--wide">
-            <p className="internal-section__eyebrow">Formação acadêmica</p>
-            <h2 id="profile-education-title">Formação</h2>
+            <h2 id="profile-education-title">Formação acadêmica</h2>
           </div>
           <ol className="profile-education__list">
             {profile.education.map((item) => (
@@ -114,8 +112,7 @@ export default async function TeamProfilePage({
       >
         <div className="container internal-section__grid">
           <div className="internal-section__heading">
-            <p className="internal-section__eyebrow">Percurso</p>
-            <h2 id="profile-experience-title">Experiência e atuação</h2>
+            <h2 id="profile-experience-title">Principais experiências</h2>
           </div>
           <ul className="profile-experience__list">
             {profile.experience.map((item) => (
@@ -131,7 +128,6 @@ export default async function TeamProfilePage({
       >
         <div className="container profile-areas__grid">
           <div className="internal-section__heading">
-            <p className="internal-section__eyebrow">Especialidades</p>
             <h2 id="profile-areas-title">Áreas de atuação</h2>
           </div>
           <ul className="profile-areas__list">

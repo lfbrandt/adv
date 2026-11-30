@@ -1,4 +1,6 @@
 import Link from "next/link";
+import { JsonLd } from "@/components/internal/JsonLd";
+import { absoluteUrl } from "@/lib/seo";
 
 type BreadcrumbItem = Readonly<{
   label: string;
@@ -7,11 +9,23 @@ type BreadcrumbItem = Readonly<{
 
 type BreadcrumbsProps = Readonly<{
   items: readonly BreadcrumbItem[];
+  currentPath?: string;
 }>;
 
-export function Breadcrumbs({ items }: BreadcrumbsProps) {
+export function Breadcrumbs({ items, currentPath }: BreadcrumbsProps) {
+  const url = currentPath ? absoluteUrl(currentPath) : undefined;
   return (
-    <nav className="breadcrumbs" aria-label="Breadcrumb">
+    <nav className="breadcrumbs" aria-label="Navegação estrutural">
+      {url ? <JsonLd data={{
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        itemListElement: items.map((item, index) => ({
+          "@type": "ListItem",
+          position: index + 1,
+          name: item.label,
+          item: index === items.length - 1 ? url : absoluteUrl(item.href ?? "/"),
+        })),
+      }} /> : null}
       <div className="container">
         <ol className="breadcrumbs__list">
           {items.map((item, index) => {

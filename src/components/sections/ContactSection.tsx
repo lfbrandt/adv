@@ -1,4 +1,5 @@
-import { LinkButton } from "@/components/ui/LinkButton";
+import Link from "next/link";
+
 import { contact } from "@/data/contact";
 
 export function ContactSection() {
@@ -42,9 +43,19 @@ export function ContactSection() {
             </div>
           </address>
 
-          <LinkButton href={contact.emailHref} variant="primary">
-            Enviar e-mail
-          </LinkButton>
+          <a
+            className="button button--primary"
+            href={contact.gmailComposeUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Escrever pelo Gmail (abre em nova aba)"
+          >
+            Escrever pelo Gmail
+          </a>
+          <Link className="editorial-link contact-section__units-link" href="/#unidades">
+            Conheça nossas unidades
+            <span className="editorial-link__arrow" aria-hidden="true">→</span>
+          </Link>
         </div>
       </div>
     </section>
